@@ -241,6 +241,6 @@
   // A hint for whoever opens the console
   console.log(
     "%c[detector]%c 1 curious developer detected (0.99). Try typing 'fire' or the Konami code. Source: github.com/MelihPAK/MelihPAK.github.io",
-    "color:#ff7a2e;font-weight:bold", "color:inherit"
+    "color:#1f3a5f;font-weight:bold", "color:inherit"
   );
 })();
