@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://melihpak.me/assets/img/og-home.png">
   <link rel="canonical" href="https://melihpak.me/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='7' width='26' height='20' fill='none' stroke='%23ff7a2e' stroke-width='3'/><rect x='3' y='2' width='14' height='6' fill='%23ff7a2e'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='7' width='26' height='20' fill='none' stroke='%231f3a5f' stroke-width='3'/><rect x='3' y='2' width='14' height='6' fill='%231f3a5f'/></svg>">
   <script>
     (function () {
       var r = document.documentElement, t = null, l = null;
@@ -26,40 +26,14 @@
       if (!l) l = (navigator.language || "").toLowerCase().indexOf("tr") === 0 ? "tr" : "en";
       r.dataset.lang = l;
       r.lang = l;
-      // ?mirror=1 is the copy shown inside the intro monitor; it never shows the intro itself
-      if (/[?&]mirror=1/.test(location.search)) r.classList.add("is-mirror");
-      else if (!matchMedia("(prefers-reduced-motion: reduce)").matches) r.classList.add("has-dive");
     })();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <!-- Intro: scroll to dive into a live miniature of this page -->
-  <section class="dive" data-dive aria-label="Intro">
-    <div class="dive-stage">
-      <p class="dive-caption mono" aria-hidden="true">
-        <span class="dive-rec"></span>
-        <span lang="en">live · scroll to dive in</span><span lang="tr">canlı · içeri dalmak için kaydır</span>
-      </p>
-      <div class="dive-monitor" data-dive-monitor>
-        <div class="dive-screen">
-          <iframe src="index.html?mirror=1" title="Live preview of this page" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
-          <span class="dive-glare" aria-hidden="true"></span>
-          <span class="dive-island" aria-hidden="true"></span>
-        </div>
-        <span class="dive-stand" aria-hidden="true"></span>
-        <span class="dive-btn dive-btn-vol" aria-hidden="true"></span>
-        <span class="dive-btn dive-btn-power" aria-hidden="true"></span>
-      </div>
-      <button class="dive-skip mono" type="button" data-dive-skip>
-        <span lang="en">skip ↓</span><span lang="tr">atla ↓</span>
-      </button>
-    </div>
-  </section>
-
   <header class="site-header">
     <div class="container">
       <a class="logo" href="#top">melihpak<span>.me</span></a>
@@ -447,6 +421,5 @@
   <script src="assets/main.js"></script>
   <script src="assets/fun.js"></script>
   <script src="assets/scroll.js"></script>
-  <script src="assets/drone.js"></script>
 </body>
 </html>
